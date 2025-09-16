@@ -18,7 +18,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "WrongwayDriverWarningSDK",
-            url: "https://github.com/Sygic/WrongwayDriverWarningSDK-SPM/raw/refs/heads/release/5.2.1/WrongwayDriverWarningSDK.xcframework.zip",
-            checksum: "59df83b17ebb187ee934a9837c4b1d0c69986031d02e24cd737a14a2152c212e")
+            url: "https://github.com/Sygic/WrongwayDriverWarningSDK-SPM/releases/download/5.3.0/WrongwayDriverWarningSDK.zip",
+            checksum: "590fc778955ac5e94b6079ff6ce66cae1e839eeaaa90167b31f7c6b7d0e9fbd6")
     ]
 )
